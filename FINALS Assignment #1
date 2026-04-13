@@ -1,0 +1,21 @@
+my_list = [3, 1, 5]
+my_list.append(2)
+print("After adding:", my_list)
+my_list.remove(1)
+print("After removing:", my_list)
+my_list.sort()
+print("Sorted list:", my_list)
+my_tuple = (10, 20, 30)
+try:
+    my_tuple[0] = 100
+except TypeError as e:
+    print("Tuple error:", e)
+print("Tuples are immutable, meaning their elements cannot be changed.")
+my_set = {1, 2, 3}
+my_set.add(4)
+my_set.remove(2)
+print("Updated set:", my_set)
+student = {"name": "JOSHUA", "age": 22}
+student["grade"] = "1"
+student["age"] = 22
+print("Dictionary keys:", student.keys())
